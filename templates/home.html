@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+
+    <style>
+        /* Full-page layout */
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Container for content */
+        .container {
+            background: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            min-width: 300px;
+            max-width: 500px;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #1a3d7c;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        /* Vertical button layout */
+        .nav-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* space between buttons */
+        }
+
+        .nav-btn {
+            padding: 12px 25px;
+            background: #1a73e8;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.2s;
+        }
+
+        .nav-btn:hover {
+            background: #0f55b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to Ark Starmap!</h1>
+        <p>Navigate the site using the buttons below to learn more about us.</p>
+
+        <div class="nav-buttons">
+            <a href="/login/" class="nav-btn">Login</a>
+            <a href="/about/" class="nav-btn">About Us</a>
+            <a href="/contact/" class="nav-btn">Contact Us</a>
+        </div>
+    </div>
+
+</body>
+</html>
