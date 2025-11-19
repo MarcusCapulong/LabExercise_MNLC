@@ -57,7 +57,7 @@ TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
 
-        # ✅ UPDATED — loads your templates folder
+       
         'DIRS': [BASE_DIR / 'templates'],
 
         'APP_DIRS': True,
